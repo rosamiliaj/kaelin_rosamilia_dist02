@@ -1,0 +1,8 @@
+<component name="libraryTable">
+  <library name="google.guava" type="repository">
+    <properties maven-id="com.google.guava:guava:33.4.8-jre" />
+    <CLASSES />
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
